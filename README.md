@@ -1,9 +1,9 @@
 # Jacobian Lens
 
 **Local certificates are not global truths.** On July 19, 2026, Levent
-Alpöge posted a degree-7 polynomial map R³→R³ with constant Jacobian
+Alpöge posted (using **Fable**) a degree-7 polynomial map R³→R³ with constant Jacobian
 determinant −2 that is *not* injective — settling the 87-year-old Jacobian
-conjecture in the negative for n = 3. This repo turns that result into a
+conjecture in the negative for n = 3. I thought it was cool and wanted to build a fresh project on it, relating ML to Math. This repo turns that result into a
 small, runnable lesson for ML practitioners who work with invertible
 networks.
 
